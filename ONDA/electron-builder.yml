@@ -1,0 +1,70 @@
+appId: com.onda.downloader
+productName: Onda
+copyright: Copyright © 2026 Onda
+
+directories:
+  output: release
+  buildResources: resources
+
+files:
+  - out/**
+  - package.json
+  - '!**/*.map'
+
+extraResources:
+  - from: resources/icon.png
+    to: icon.png
+  - from: resources/bin
+    to: bin
+    filter:
+      - '**/*'
+      - '!.gitkeep'
+
+asar: true
+compression: normal
+electronLanguages:
+  - pt-BR
+  - en-US
+
+win:
+  icon: resources/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  artifactName: Onda-${version}-${arch}-${os}.${ext}
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Onda
+  uninstallDisplayName: Onda
+  deleteAppDataOnUninstall: false
+
+portable:
+  artifactName: Onda-${version}-portable.${ext}
+
+mac:
+  icon: resources/icon.png
+  category: public.app-category.utilities
+  target:
+    - dmg
+    - zip
+  artifactName: Onda-${version}-${arch}-${os}.${ext}
+
+linux:
+  icon: resources/icon.png
+  category: AudioVideo
+  target:
+    - AppImage
+    - deb
+  artifactName: Onda-${version}-${arch}-${os}.${ext}
+  maintainer: Onda
+
+publish: null

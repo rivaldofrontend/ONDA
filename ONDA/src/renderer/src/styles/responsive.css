@@ -1,0 +1,210 @@
+/* ------------------------------------------------------------------------- */
+/* Telas amplas                                                              */
+/* ------------------------------------------------------------------------- */
+
+@media (min-width: 1560px) {
+  .workspace {
+    padding: 18px 26px 24px;
+  }
+
+  .workspace-grid {
+    grid-template-columns: minmax(0, 1fr) 420px;
+    gap: 22px;
+  }
+
+  .preview-card {
+    grid-template-columns: clamp(240px, 30%, 320px) minmax(0, 1fr);
+  }
+}
+
+/* ------------------------------------------------------------------------- */
+/* Janelas médias (1080–1320px)                                              */
+/* ------------------------------------------------------------------------- */
+
+@media (max-width: 1320px) {
+  .workspace {
+    padding: 14px 16px 16px;
+  }
+
+  .workspace-grid {
+    grid-template-columns: minmax(0, 1fr) 372px;
+    gap: 14px;
+  }
+
+  .topbar {
+    gap: 10px;
+  }
+
+  .dest-name {
+    max-width: 78px;
+  }
+
+  .preview-card {
+    gap: 14px;
+    padding: 13px;
+  }
+
+  .preview-title {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 1180px) {
+  .workspace-grid {
+    grid-template-columns: minmax(0, 1fr) 348px;
+  }
+
+  .topbar {
+    padding-left: 12px;
+    gap: 8px;
+  }
+
+  .brand-name {
+    display: none;
+  }
+
+  .dest-name {
+    max-width: 66px;
+  }
+
+  .url-provider {
+    max-width: 96px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .preview-card {
+    grid-template-columns: 190px minmax(0, 1fr);
+  }
+
+  .preview-thumb-wrap {
+    min-height: 150px;
+  }
+
+  .preview-description {
+    display: none;
+  }
+
+  .options-grid {
+    gap: 10px;
+  }
+
+  .format-footer {
+    flex-wrap: wrap;
+  }
+
+  .download-btn {
+    flex: 1 1 190px;
+  }
+
+  .quality-grid {
+    grid-template-columns: repeat(auto-fill, minmax(172px, 1fr));
+  }
+
+  .settings-layout {
+    grid-template-columns: 196px minmax(0, 1fr);
+  }
+
+  .settings-content {
+    padding: 18px 18px 22px;
+  }
+}
+
+/* ------------------------------------------------------------------------- */
+/* Alturas reduzidas (720px)                                                 */
+/* ------------------------------------------------------------------------- */
+
+@media (max-height: 780px) {
+  .empty-state {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  .wave-tile {
+    width: 72px;
+    height: 72px;
+    margin-bottom: 16px;
+    border-radius: 22px;
+  }
+
+  .wave-tile span {
+    height: 30px;
+  }
+
+  .eyebrow-pill {
+    margin-bottom: 12px;
+  }
+
+  .empty-hero h1 {
+    font-size: 30px;
+  }
+
+  .empty-lead {
+    margin-top: 10px;
+    font-size: 13px;
+  }
+
+  .empty-hint {
+    margin-top: 12px;
+  }
+
+  .provider-strip {
+    margin-top: 16px;
+  }
+
+  .steps-grid {
+    margin-top: 18px;
+  }
+
+  .step-card {
+    padding: 12px 13px 13px;
+  }
+
+  .step-top {
+    margin-bottom: 8px;
+  }
+
+  .settings-card {
+    height: calc(100vh - 44px);
+  }
+
+  .modal-overlay {
+    padding: 20px 24px 20px;
+  }
+}
+
+@media (max-height: 700px) {
+  .steps-grid {
+    display: none;
+  }
+
+  .empty-lead {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+/* ------------------------------------------------------------------------- */
+/* Preferência por menos movimento                                           */
+/* ------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .wave-tile span {
+    transform: scaleY(0.72);
+  }
+
+  .wave-tile span:nth-child(3) {
+    transform: scaleY(1);
+  }
+}

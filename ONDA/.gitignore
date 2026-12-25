@@ -1,0 +1,29 @@
+# Dependências e builds
+node_modules/
+out/
+dist/
+release/
+*.tsbuildinfo
+
+# Binários baixados localmente (yt-dlp/ffmpeg)
+resources/bin/*
+!resources/bin/.gitkeep
+
+# Ambiente e logs
+.env
+.env.local
+*.log
+logs/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Artefatos temporários de teste
+test-results/
+playwright-report/
+docs/tmp/
